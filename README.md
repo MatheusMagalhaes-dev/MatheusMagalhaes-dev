@@ -1,36 +1,22 @@
 # Matheus Magalhães
 
-+ 👨🏻‍💻 full stack developer
-+ 💻 designer and technology lover 
-+ 📔 passionate about studies 
-+ 🌅 fond of new horizons
+Desenvolvedor **fullstack em evolução, com foco em backend** · Formado em Sistemas para Internet
 
-# About me 🙋‍♂️
-+ 22 years
-+ I live in São Roque, São Paulo.
-+ study at technology College São Roque 📚.
-+ I'm from São Roque, São Paulo.
-+ I like to watch movies and series of and all the nerd culture 🎥.
-+ I love playing video games 🕹.
-+ I like metal, rock, rap, pop and many other musical styles 🎸.
-+ I'm starting to raise my portfolio on github, come back often 
-  
----------------------------
-  
-# My social networks
+Trabalho com APIs, validação de dados, tratamento de erros e testes automatizados. Também uso **agentes de IA** para automatizar tarefas e fluxos de trabalho, com critério e revisão.
 
-  <a href="https://www.instagram.com/matheusmagalhaes.dev/"><img src="https://skillicons.dev/icons?i=instagram"></a>
-  <a href="https://www.linkedin.com/in/matheus-magalh%C3%A3es-962b4024a/"><img src="https://skillicons.dev/icons?i=linkedin"></a> 
+## Projetos em destaque
 
---------------------------
-  
-![Matheus Magalhaes-dev's GitHub stats](https://github-readme-stats.vercel.app/api?username=MatheusMagalhaes-dev&show_icons&theme=dark)
-  
---------------------------
+- **AMVE Flow** — App mobile de tarefas estilo Kanban com Flutter/Dart + Python/FastAPI + PostgreSQL/SQLAlchemy, CRUD de quadros, listas e tarefas via API REST. Protótipo funcional v0.1.1 rodando em Android físico.
+- **AMVE Cinema** — Projeto de filmes com CRUD e testes automatizados, incluindo a API `estudo-fastapi` em Python/FastAPI que consome e transforma dados no padrão TMDB, com **26 testes automatizados com Pytest passando**.
+- **Recanto das Borboletas** — Site institucional desenvolvido para uma pousada, com identidade visual própria e evolução planejada para sistema de reservas em FastAPI + PostgreSQL.
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MatheusMagalhaes-dev&theme=dark)](https://github.com/MatheusMagalhaes-dev/github-readme-stats)
-  
---------------------------------------
+## Stack
 
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,ts,ae,bootstrap,figma,git,github,ps,pr,vscode,svelte)](https://skillicons.dev)
+`TypeScript` `JavaScript` `Python` `FastAPI` `Pytest` `PostgreSQL` `Flutter` `Dart` `Angular` `Node.js` `Express` `MongoDB` `MySQL` `Agentes de IA`
 
+## Contato
+
+- LinkedIn: https://www.linkedin.com/in/matheusmagalhaess/
+- E-mail: matheus4magalhaes@gmail.com
+
+Aberto a oportunidades como desenvolvedor júnior/fullstack, com foco em backend, remoto ou híbrido na região de São Roque/SP.
